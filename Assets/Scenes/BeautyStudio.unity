@@ -157,10 +157,10 @@ CapsuleCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 2
-  m_Radius: 0.5000001
+  m_Radius: 0.5
   m_Height: 2
   m_Direction: 1
-  m_Center: {x: 0.000000059604645, y: 0, z: -0.00000008940697}
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!23 &176991284
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -243,6 +243,7 @@ GameObject:
   m_Component:
   - component: {fileID: 414864727}
   - component: {fileID: 414864728}
+  - component: {fileID: 414864729}
   m_Layer: 0
   m_Name: Lipstick
   m_TagString: Untagged
@@ -281,6 +282,27 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ProductRotation
   rotationSpeed: 30
+--- !u!65 &414864729
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 414864726}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.5, y: 1.5, z: 0.5}
+  m_Center: {x: 0, y: 0.75, z: 0}
 --- !u!1 &535148412
 GameObject:
   m_ObjectHideFlags: 0
@@ -420,7 +442,7 @@ GameObject:
   - component: {fileID: 544562347}
   - component: {fileID: 544562346}
   - component: {fileID: 544562345}
-  m_Layer: 0
+  m_Layer: 2
   m_Name: LipstickStand
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -646,7 +668,7 @@ GameObject:
   - component: {fileID: 742730541}
   - component: {fileID: 742730540}
   - component: {fileID: 742730539}
-  m_Layer: 0
+  m_Layer: 2
   m_Name: CreamStand
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -786,10 +808,10 @@ CapsuleCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 2
-  m_Radius: 0.5000001
+  m_Radius: 0.5
   m_Height: 2
   m_Direction: 1
-  m_Center: {x: 0.000000059604645, y: 0, z: -0.00000008940697}
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!23 &840977693
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -900,10 +922,10 @@ CapsuleCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 2
-  m_Radius: 0.5000001
+  m_Radius: 0.5
   m_Height: 2
   m_Direction: 1
-  m_Center: {x: 0.000000059604645, y: 0, z: -0.00000008940697}
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!23 &974849698
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -1260,7 +1282,7 @@ GameObject:
   - component: {fileID: 1134285820}
   - component: {fileID: 1134285819}
   - component: {fileID: 1134285818}
-  m_Layer: 0
+  m_Layer: 2
   m_Name: LipstickGold
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1400,10 +1422,10 @@ CapsuleCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 2
-  m_Radius: 0.5000001
+  m_Radius: 0.5
   m_Height: 2
   m_Direction: 1
-  m_Center: {x: 0.000000059604645, y: 0, z: -0.00000008940697}
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!23 &1209384701
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -1514,10 +1536,10 @@ CapsuleCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 2
-  m_Radius: 0.5000001
+  m_Radius: 0.5
   m_Height: 2
   m_Direction: 1
-  m_Center: {x: 0.000000059604645, y: 0, z: -0.00000008940697}
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!23 &1281100454
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -1755,10 +1777,10 @@ CapsuleCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 2
-  m_Radius: 0.5000001
+  m_Radius: 0.5
   m_Height: 2
   m_Direction: 1
-  m_Center: {x: 0.000000059604645, y: 0, z: -0.00000008940697}
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!23 &1364122194
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -1843,7 +1865,7 @@ GameObject:
   - component: {fileID: 1576965317}
   - component: {fileID: 1576965316}
   - component: {fileID: 1576965315}
-  m_Layer: 0
+  m_Layer: 2
   m_Name: CreamGold
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1957,7 +1979,7 @@ GameObject:
   - component: {fileID: 1620634878}
   - component: {fileID: 1620634877}
   - component: {fileID: 1620634876}
-  m_Layer: 0
+  m_Layer: 2
   m_Name: PerfumeStand
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2097,10 +2119,10 @@ CapsuleCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 2
-  m_Radius: 0.5000001
+  m_Radius: 0.5
   m_Height: 2
   m_Direction: 1
-  m_Center: {x: 0.000000059604645, y: 0, z: -0.00000008940697}
+  m_Center: {x: 0, y: 0, z: 0}
 --- !u!23 &1671627161
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -2409,7 +2431,7 @@ GameObject:
   - component: {fileID: 1978735802}
   - component: {fileID: 1978735801}
   - component: {fileID: 1978735800}
-  m_Layer: 0
+  m_Layer: 2
   m_Name: PerfumeGold
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -2636,6 +2658,7 @@ GameObject:
   - component: {fileID: 2018243123}
   - component: {fileID: 2018243126}
   - component: {fileID: 2018243127}
+  - component: {fileID: 2018243128}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -2773,6 +2796,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d9671c468990da498d4394286e33caf, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CameraProjection
+--- !u!114 &2018243128
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2018243122}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2851ca2dbd12591459f838c79b188d3d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ProductSelection
 --- !u!1 &2136415365
 GameObject:
   m_ObjectHideFlags: 0
