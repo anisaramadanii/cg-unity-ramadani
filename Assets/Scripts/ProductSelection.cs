@@ -7,10 +7,8 @@ public class ProductSelection : MonoBehaviour
 
     void Update()
     {
-        if (Mouse.current == null)
-            return;
-
-        if (Mouse.current.leftButton.wasPressedThisFrame)
+        if (Mouse.current != null &&
+            Mouse.current.leftButton.wasPressedThisFrame)
         {
             Ray ray = Camera.main.ScreenPointToRay(
                 Mouse.current.position.ReadValue());
@@ -31,6 +29,19 @@ public class ProductSelection : MonoBehaviour
                     selectedProduct = product.transform;
                     selectedProduct.localScale = Vector3.one * 1.15f;
                 }
+            }
+        }
+
+        if (Keyboard.current != null &&
+            Keyboard.current.cKey.wasPressedThisFrame &&
+            selectedProduct != null)
+        {
+            ProductColor productColor =
+                selectedProduct.GetComponent<ProductColor>();
+
+            if (productColor != null)
+            {
+                productColor.ChangeColor();
             }
         }
     }

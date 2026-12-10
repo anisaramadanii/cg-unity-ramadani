@@ -244,6 +244,7 @@ GameObject:
   - component: {fileID: 414864727}
   - component: {fileID: 414864728}
   - component: {fileID: 414864729}
+  - component: {fileID: 414864730}
   m_Layer: 0
   m_Name: Lipstick
   m_TagString: Untagged
@@ -303,6 +304,19 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.5, y: 1.5, z: 0.5}
   m_Center: {x: 0, y: 0.75, z: 0}
+--- !u!114 &414864730
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 414864726}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a97a1ef263abf5b47bc14c9101c9bdc1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ProductColor
+  targetRenderer: {fileID: 176991284}
 --- !u!1 &535148412
 GameObject:
   m_ObjectHideFlags: 0
@@ -1232,6 +1246,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1119152728}
   - component: {fileID: 1119152729}
+  - component: {fileID: 1119152730}
   m_Layer: 0
   m_Name: Perfume
   m_TagString: Untagged
@@ -1270,6 +1285,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ProductRotation
   rotationSpeed: 25
+--- !u!114 &1119152730
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1119152727}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a97a1ef263abf5b47bc14c9101c9bdc1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ProductColor
+  targetRenderer: {fileID: 1795139858}
 --- !u!1 &1134285817
 GameObject:
   m_ObjectHideFlags: 0
@@ -2818,6 +2846,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2136415366}
   - component: {fileID: 2136415367}
+  - component: {fileID: 2136415368}
   m_Layer: 0
   m_Name: Cream
   m_TagString: Untagged
@@ -2856,6 +2885,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ProductRotation
   rotationSpeed: 20
+--- !u!114 &2136415368
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2136415365}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a97a1ef263abf5b47bc14c9101c9bdc1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ProductColor
+  targetRenderer: {fileID: 974849698}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
