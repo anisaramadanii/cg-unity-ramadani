@@ -423,7 +423,7 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 492021530}
-  m_Mesh: {fileID: 1459795557}
+  m_Mesh: {fileID: 1457299774}
 --- !u!4 &492021533
 Transform:
   m_ObjectHideFlags: 0
@@ -706,6 +706,7 @@ GameObject:
   - component: {fileID: 544883704}
   - component: {fileID: 544883703}
   - component: {fileID: 544883702}
+  - component: {fileID: 544883706}
   m_Layer: 0
   m_Name: Floor
   m_TagString: Untagged
@@ -759,7 +760,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 991d67b67b2f72b4a81736398d6357ae, type: 2}
+  - {fileID: 2100000, guid: f43fa8d04cc1f98478efc1efae565d2c, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -806,6 +807,21 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &544883706
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 544883701}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c253d251cf4cb14bbd803cd2f7ffa45, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FloorTextureGenerator
+  floorMaterial: {fileID: 2100000, guid: f43fa8d04cc1f98478efc1efae565d2c, type: 2}
+  textureSize: 256
+  tileSize: 64
 --- !u!1 &742730538
 GameObject:
   m_ObjectHideFlags: 0
@@ -2313,7 +2329,7 @@ Transform:
   m_Children: []
   m_Father: {fileID: 414864727}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!43 &1459795557
+--- !u!43 &1457299774
 Mesh:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
