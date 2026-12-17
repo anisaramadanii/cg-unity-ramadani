@@ -13,6 +13,7 @@ public class CameraProjection : MonoBehaviour
 
     void Update()
     {
+        if (StudioUIManager.IsMenuOpen) return;
         if (Keyboard.current != null &&
             Keyboard.current.pKey.wasPressedThisFrame)
         {

@@ -14,6 +14,7 @@ public class StudioAssistantAnimation : MonoBehaviour
 
     void Update()
     {
+        if (StudioUIManager.IsMenuOpen) return;
         if (Keyboard.current == null)
             return;
 

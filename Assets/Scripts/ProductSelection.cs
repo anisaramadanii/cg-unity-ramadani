@@ -7,6 +7,7 @@ public class ProductSelection : MonoBehaviour
 
     void Update()
     {
+        if (StudioUIManager.IsMenuOpen) return;
         if (Mouse.current != null &&
             Mouse.current.leftButton.wasPressedThisFrame)
         {

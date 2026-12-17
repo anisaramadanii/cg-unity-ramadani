@@ -17,6 +17,7 @@ public class PowderPhysics : MonoBehaviour
 
     void Update()
     {
+        if (StudioUIManager.IsMenuOpen) return;
         if (Keyboard.current == null)
             return;
 
