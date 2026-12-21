@@ -391,3 +391,7 @@ Developed by Anisa Ramadani and Rumejsa Ramadani.
 Computer Graphics – International Balkan University
 
 Winter Semester 2026/2027
+
+## Demo Video
+
+[Watch the full project demonstration (2:41)](https://drive.google.com/file/d/1M3MV9g_bo9t75YGU29g3pjKmfGk7khZJ/view?usp=sharing)
