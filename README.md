@@ -332,7 +332,7 @@ The following division describes the planned presentation and defense responsibi
 - Project documentation
 - Presentation preparation
 
-Individual development contributions: To be confirmed by both team members.
+Rumejsa Ramadani completed the final WebGL functional testing and documented the results in [Final Test Report](Docs/Final_Test_Report.md).
 
 ## Credits and Licenses
 
