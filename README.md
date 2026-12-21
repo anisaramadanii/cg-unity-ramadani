@@ -12,8 +12,8 @@ Beauty Studio 3D – Computer Graphics Project
 
 ## Team Information
 
-- Anisa Ramadani – Student ID: YOUR_ID
-- Rumejsa Ramadani – Student ID: YOUR_ID
+- Anisa Ramadani – Student ID:
+- Rumejsa Ramadani – Student ID:
 - Course: Computer Graphics
 - University: International Balkan University
 - Semester: Winter Semester 2026/2027
