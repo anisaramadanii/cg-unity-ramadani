@@ -343,7 +343,7 @@ Individual development contributions: To be confirmed by both team members.
 | Elizabeth character and animations    | [Adobe Mixamo](https://www.mixamo.com/)                                     | Adobe Mixamo terms      |
 | Brown Photostudio 02 HDRI             | [Poly Haven](https://polyhaven.com/a/brown_photostudio_02)                  | CC0                     |
 | Warm_UI_Click_6 by SignatureSoundsOrg | [Freesound](https://freesound.org/people/SignatureSoundsOrg/sounds/883407/) | CC0                     |
-| Background music                      | Source and author to be confirmed                                           | License to be confirmed |
+| Peaceful Piano Loop by archtects | [Freesound](https://freesound.org/people/archtects/sounds/577461/) | CC0 |
 
 ### Tools and Packages
 
