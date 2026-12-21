@@ -128,18 +128,18 @@ All implemented features are located in the BeautyStudio scene.
 
 ### 3.5 Rendering
 
-| Requirement                       | Implementation                                   | Explanation                                                                              |
-| --------------------------------- | ------------------------------------------------ | ---------------------------------------------------------------------------------------- |
-| Three light types [M]             | Directional Light, StudioLight, PerfumeSpotLight | Directional, point and spot lighting illuminate the showroom.                            |
-| Real-time shadows [M]             | Directional Light, PerfumeSpotLight              | Soft shadows and adjusted shadow bias improve rendering quality.                         |
-| Baked and mixed lighting [M]      | Lighting Settings, StudioLightProbes             | Baked indirect lighting and light probes improve scene illumination.                     |
-| Reflection probe [M]              | StudioReflectionProbe                            | Captures the surrounding environment for reflective materials.                           |
-| Linear color space [M]            | Player Settings                                  | Lighting calculations use linear color space.                                            |
-| Post-processing [M]               | StudioPostProcessing, Main Camera                | Bloom, ACES tonemapping and FXAA improve the final image.                                |
-| Raycasting [M]                    | Main Camera, ProductSelection.cs                 | Physics.Raycast detects products selected by the mouse.                                  |
-| Rendering performance [M]         | Main Camera, Occlusion Culling                   | Camera clipping and occlusion culling are configured. WebGL FPS verification is pending. |
-| Advanced post-processing [B]      | Not implemented                                  | Optional feature.                                                                        |
-| In-app performance debug menu [B] | Not implemented                                  | Optional feature.                                                                        |
+| Requirement                       | Implementation                                   | Explanation                                                                                                                     |
+| --------------------------------- | ------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------- |
+| Three light types [M]             | Directional Light, StudioLight, PerfumeSpotLight | Directional, point and spot lighting illuminate the showroom.                                                                   |
+| Real-time shadows [M]             | Directional Light, PerfumeSpotLight              | Soft shadows and adjusted shadow bias improve rendering quality.                                                                |
+| Baked and mixed lighting [M]      | Lighting Settings, StudioLightProbes             | Baked indirect lighting and light probes improve scene illumination.                                                            |
+| Reflection probe [M]              | StudioReflectionProbe                            | Captures the surrounding environment for reflective materials.                                                                  |
+| Linear color space [M]            | Player Settings                                  | Lighting calculations use linear color space.                                                                                   |
+| Post-processing [M]               | StudioPostProcessing, Main Camera                | Bloom, ACES tonemapping and FXAA improve the final image.                                                                       |
+| Raycasting [M]                    | Main Camera, ProductSelection.cs                 | Physics.Raycast detects products selected by the mouse.                                                                         |
+| Rendering performance [M]         | Main Camera, Occlusion Culling                   | Camera clipping and occlusion culling configured. WebGL reached 58.3 FPS in a Chrome test. Tested in Chrome, Edge, and Firefox. |
+| Advanced post-processing [B]      | Not implemented                                  | Optional feature.                                                                                                               |
+| In-app performance debug menu [B] | Not implemented                                  | Optional feature.                                                                                                               |
 
 ### 3.6 Animation and Simulation
 
@@ -240,7 +240,11 @@ Occlusion culling is enabled to reduce unnecessary rendering.
 
 During final testing, the Unity Editor displayed approximately 83 FPS in one measurement. This is an Editor measurement, not a WebGL benchmark.
 
-The WebGL performance target is at least 30 FPS. Browser FPS verification remains pending.
+The WebGL build was tested in Google Chrome, Microsoft Edge, and Mozilla Firefox. During a Chrome performance test, the browser reported 58.3 FPS, exceeding the target of 30 FPS in that measurement. Performance may vary depending on hardware, browser, and system workload.
+
+**WebGL Performance Test – 58.3 FPS**
+
+![WebGL Performance Test](Docs/Screenshots/SC36_WebGL_Performance.png)
 
 ## How to Run
 
